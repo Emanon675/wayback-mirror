@@ -1,5 +1,13 @@
 [
   {
+    "slug": "www.wikipedia.org-latest-72e64c",
+    "target_url": "https://www.wikipedia.org/",
+    "snapshot_url": "https://web.archive.org/web/20261225172139/https://www.wikipedia.org/",
+    "timestamp": "20261225172139",
+    "entry": "snapshots/www.wikipedia.org-latest-72e64c/web.archive.org/web/20261225172139/https:/www.wikipedia.org/index.html",
+    "added": "2026-12-26T12:36:06Z"
+  },
+  {
     "slug": "example.com-latest-b559c7",
     "target_url": "https://example.com/",
     "snapshot_url": "https://web.archive.org/web/20261226030454/https://example.com/",
